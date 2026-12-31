@@ -1,6 +1,6 @@
-    ** Assigning role in Azure Portal **
+   ## Assigning role in Azure Portal
 
-Step-by-Step: Assign in the Azure Portal
+### Step-by-Step: Assign in the Azure Portal
 
 1. Open the target Management group, Subscription, Resource group, or Resource.
 2. Select Access control (IAM) → Add → Add role assignment.

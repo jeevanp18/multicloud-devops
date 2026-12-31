@@ -1,13 +1,13 @@
-    ** Adding Subscription on Microsoft Azure Account **
+ # Adding Subscription on Microsoft Azure Account
 
-- What You Need Before Starting
+## What You Need Before Starting
 
-• New Account Identity. A Microsoft (@outlook.com, @hotmail.com) or GitHub account that has never been used for an Azure free trial before.
-• Phone Number. An active mobile number to receive an SMS or voice verification code.
-• Valid Payment Card (India Rules). A Visa or Mastercard credit card.
+* New Account Identity. A Microsoft (@outlook.com, @hotmail.com) or GitHub account that has never been used for an Azure free trial before.
+* Phone Number. An active mobile number to receive an SMS or voice verification code.
+* Valid Payment Card (India Rules). A Visa or Mastercard credit card.
 
 
-- Step-by-Step Sign-Up Process
+## Step-by-Step Sign-Up Process
 
 1. Open the Signup Page. Go to the Microsoft Azure Free Account page and click Start free.
 2. Sign In. Log in with your Microsoft or GitHub account (or create a new one on the spot).

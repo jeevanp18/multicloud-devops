@@ -1,5 +1,5 @@
 
-  ** Create resource group in the Azure Portal **
+  ## Create resource group in the Azure Portal 
 
 1. Sign in to the Azure portal (portal.azure.com).
 
